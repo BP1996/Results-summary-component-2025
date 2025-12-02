@@ -21,7 +21,7 @@
     background-color: white;
     display: grid;
     grid-template-columns: 325px 325px;
-    border-radius: 25px;
+    border-radius: 20px;
 }
 
 .resultado{
@@ -29,7 +29,7 @@
     padding: 30px;
     display: flex;
     flex-direction: column;
-    border-radius: 25px;
+    border-radius: 20px;
     justify-content: space-between;
     align-items: center;
 }
@@ -67,8 +67,11 @@
 
 .dados{
     padding: 30px;
-    border-radius: 25px;
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .resultado p{
@@ -108,15 +111,21 @@
 
 .logo-nome{
     display: flex;
-    gap: 5px;
+    align-items: center;
+    gap: 10px;
 }
 
 .dados a{
     background-color: hsl(224, 30%, 27%);
     color: hsl(0, 0%, 100%);
+    text-align: center;
     width: 250px;
     padding: 15px 10px;
     border-radius: 30px;
+}
+
+.dados a:hover{
+    background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
 }
 
 .reaction{
@@ -153,4 +162,14 @@
 .visual p{
     color: hsla(234, 85%, 45%);
     font-weight: 800;
+}
+
+.detalhe{
+    font-weight: 800;
+    color: hsl(224, 30%, 27%);
+}
+
+.detalhe span{
+    color: hsla(224, 30%, 27%, .7);
+    font-weight: 600;
 }
