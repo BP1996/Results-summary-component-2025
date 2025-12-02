@@ -1,0 +1,156 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    text-decoration: none;
+}
+
+.bg{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(236, 242, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Hanken Grotesk", sans-serif;
+}
+
+.container{
+    width: 650px;
+    height: 440px;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 325px 325px;
+    border-radius: 25px;
+}
+
+.resultado{
+    background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.resultado h2{
+    color: hsla(0, 0%, 100%, 0.8);
+}
+
+.resultado-dado-bg{
+    text-align: center;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(to bottom, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+
+}
+
+.resultado-dado-bg h1{
+    color: white;
+    font-size: 5rem;
+}
+
+.resultado-dado-bg span{
+    font-size: 1.3rem;
+    color: hsla(0, 0%, 100%, 0.8);
+}
+
+.resultado h3{
+    color: white;
+    font-size: 2rem;
+}
+
+.dados{
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.resultado p{
+    font-size: 1.125rem;
+    text-align: center;
+    color: hsla(0, 0%, 100%, 0.8);
+    width: 26ch;
+}
+
+.dados{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dados h2{
+    align-self: start;
+}
+
+.dados-lista{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.dados-item{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 250px;
+    padding: 15px 10px;
+    border-radius: 8px;
+}
+
+.logo-nome{
+    display: flex;
+    gap: 5px;
+}
+
+.dados a{
+    background-color: hsl(224, 30%, 27%);
+    color: hsl(0, 0%, 100%);
+    width: 250px;
+    padding: 15px 10px;
+    border-radius: 30px;
+}
+
+.reaction{
+    background-color: hsla(0, 100%, 67%, .1);
+}
+
+.reaction p{
+    color: hsla(0, 100%, 67%);
+    font-weight: 800;
+}
+
+.memory{
+    background-color: hsla(39, 100%, 56%, 0.1);
+}
+
+.memory p{
+    color: hsla(39, 100%, 56%);
+    font-weight: 800;
+}
+
+.verbal{
+    background-color: hsla(166, 100%, 37%, .1);
+}
+
+.verbal p{
+    color: hsla(166, 100%, 37%);
+    font-weight: 800;
+}
+
+.visual{
+    background-color: hsla(234, 85%, 45%, 0.1);
+}
+
+.visual p{
+    color: hsla(234, 85%, 45%);
+    font-weight: 800;
+}
